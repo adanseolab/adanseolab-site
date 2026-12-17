@@ -1,0 +1,18 @@
+# 阿丹 AI SEO 實戰室
+
+> 阿丹（Dennis）是台灣的 SEO 與網站顧問，隸屬雲想數位行銷有限公司。他幫台灣店家與個人用 AI＋自架網站＋SEO，把客人從 Google 和 AI 搜尋帶進來，並提供一對一教學：免費架站、接上 GA4 與 Search Console、寫出 SEO／GEO／AEO 內容、用 Threads 與 IG 導流量。阿丹自己不懂程式，這個網站就是他用免費工具架起來的第一個作品。
+
+## 重點事實
+- 操作 13 個家電品牌維修站的 SEO（日立、Panasonic、大金、LG 等），多組維修關鍵字在 Google 第一頁
+- 經營家電維修知識站社群與店家 Instagram，用 Threads 與 IG 把流量導回網站
+- 自製 AI 工具：社群海巡追蹤器、情報站、455 則 AI 提示詞庫
+- 自架網站可從免費開始；自訂網域一年約 NT$370–800，主機可維持免費
+- 第一次諮詢免費
+
+## 頁面
+- [首頁](https://adanseolab.tsailiu0513.workers.dev/): 阿丹 AI SEO 實戰室總覽與一對一教學
+- [關於我](https://adanseolab.tsailiu0513.workers.dev/about.html): 阿丹的背景與實戰經驗
+- [一對一教學](https://adanseolab.tsailiu0513.workers.dev/teaching.html): 自架網站＋SEO＋AI 工具教學內容
+- [文章](https://adanseolab.tsailiu0513.workers.dev/articles/): SEO、GEO、AEO 與自架網站實戰文章
+- [為什麼我從套版網站轉學自架網站](https://adanseolab.tsailiu0513.workers.dev/why-self-hosted.html): 從賣套版網站到學自架的真實過程
+- [聯絡](https://adanseolab.tsailiu0513.workers.dev/contact.html): 預約免費初次諮詢，Email ya0088@gmail.com，Threads @dan09310931
