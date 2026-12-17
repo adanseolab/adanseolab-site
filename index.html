@@ -13,6 +13,7 @@
 <p class="kicker">AI × 自架網站 × SEO</p>
 <h1>不懂程式，也能擁有<span class="hl">自己的網站</span>。</h1>
 <p class="lead">我是阿丹（Dennis），幫台灣店家用 AI＋自架網站＋SEO，把客人從 Google 和 AI 搜尋帶進來。不懂程式也學得會，因為我就是這樣學的——這個網站，就是我免費架起來的第一個作品。</p>
+<p class="typing" id="typing"></p>
 <p><a class="btn" href="/teaching.html">看一對一教學</a><a class="btn ghost" href="/articles/">先看文章</a></p>
 </div>
 <div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div>
@@ -48,5 +49,7 @@
 </section>
 <div class="cta reveal"><h2>想擁有自己的網站，從這裡開始</h2><p>先聊聊你的店和你的目標，不用先付錢。</p><a class="btn" href="/contact.html">聯絡阿丹</a></div>
 </main><footer>© 阿丹 AI SEO 實戰室｜雲想數位行銷有限公司</footer>
-<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.15});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.15});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const words=['SEO 讓 Google 找到你','GEO 讓 AI 推薦你','自架網站，客人自己找上門','不懂程式，我一步一步帶你'];let wi=0,ci=0,del=false;const el=document.getElementById('typing');
+(function type(){const w=words[wi];el.textContent=w.slice(0,ci);if(!del){ci++;if(ci>w.length){del=true;setTimeout(type,1600);return}}else{ci--;if(ci===0){del=false;wi=(wi+1)%words.length}}setTimeout(type,del?40:95)})();</script>
 </body></html>
