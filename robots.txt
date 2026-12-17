@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://YOUR-SITE.pages.dev/sitemap.xml
+
+Sitemap: https://adanseolab.tsailiu0513.workers.dev/sitemap.xml
